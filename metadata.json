@@ -1,0 +1,9 @@
+{
+  "name": "MayaTutor",
+  "description": "A real-time academic companion and universal learning assistant for students studying in non-native languages.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
